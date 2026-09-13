@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Еще один блог программиста</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Еще один блог программиста</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ru-ru</language>
+    
+    
+    
+    <lastBuildDate>Fri, 24 Jul 2026 21:21:17 +0300</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Эффективный и современный C&#43;&#43;</title>
+      <link>http://localhost:1313/post/modern_effective_cpp/</link>
+      <pubDate>Fri, 24 Jul 2026 21:21:17 +0300</pubDate>
+      
+      
+      
+      <guid>http://localhost:1313/post/modern_effective_cpp/</guid>
+      <description>
+
+
+&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Эффективный и современный C++
+  &lt;a href=&#34;#%d1%8d%d1%84%d1%84%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%bd%d1%8b%d0%b9-%d0%b8-%d1%81%d0%be%d0%b2%d1%80%d0%b5%d0%bc%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-c&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h1&gt;
+
+
+
+
+&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;О книге
+  &lt;a href=&#34;#%d0%be-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b5&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;p&gt;Прочитал &amp;ldquo;Эффективный и современный C++&amp;rdquo; Скота Мейерса. Книга написана шикарно - в формате конкретных рекомендаций.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Мастер и Маргарита</title>
+      <link>http://localhost:1313/post/masterandmargarita/</link>
+      <pubDate>Fri, 26 Jun 2026 21:59:26 +0300</pubDate>
+      
+      
+      
+      <guid>http://localhost:1313/post/masterandmargarita/</guid>
+      <description>
+
+
+&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Мастер и Маргарита
+  &lt;a href=&#34;#%d0%bc%d0%b0%d1%81%d1%82%d0%b5%d1%80-%d0%b8-%d0%bc%d0%b0%d1%80%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b0&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h1&gt;
+
+
+
+
+&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;О книге
+  &lt;a href=&#34;#%d0%be-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b5&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;p&gt;Мастер и Маргарита - фантастическое произведение М.А. Булгакова. Недавно мне довелось его перечитать.
+Кто не помнит или не читал, в романе 3 сюжетные арки, сплетающиеся в одну.
+Основная - это путешествие сил зла по Москве. Зло наказывает людей за злодеяния, принося таким образом в мир добро.
+Кажется, что сталкиваются сила света и тьмы так, как два различных ведомства. Повстречавшие зло москвичи, оказываются под арестом или в больнице для душевнобольных.
+Вторая тема - это любовная тема мастера и Маргариты. Любящая мастера Маргарита идет на огромные жертвы, чтоб вернуть себе мастера. Становиться ведьмой&amp;hellip; (Рекомендую, прочесть книгу).
+Третья история - это роман в романе, рассказывающим о Понтии Пилате. Так напоминает рекурсию, ведь роман в романе и сама книга &amp;ldquo;Мастер и Маргариты&amp;rdquo; были почти сожжены.
+Роман констатирует: &amp;ldquo;Трусость, несомненно, один из самых страшных пороков&amp;rdquo;.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Greeting</title>
+      <link>http://localhost:1313/post/greeting/</link>
+      <pubDate>Fri, 26 Jun 2026 20:15:21 +0300</pubDate>
+      
+      
+      
+      <guid>http://localhost:1313/post/greeting/</guid>
+      <description>
+
+
+&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Привет, мир
+  &lt;a href=&#34;#%d0%bf%d1%80%d0%b8%d0%b2%d0%b5%d1%82-%d0%bc%d0%b8%d1%80&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h1&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
