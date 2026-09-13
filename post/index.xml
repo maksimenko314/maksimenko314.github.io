@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Еще один блог программиста</title>
-    <link>http://localhost:1313/post/</link>
+    <link>https://maksimenko314.github.io/post/</link>
     <description>Recent content in Posts on Еще один блог программиста</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ru-ru</language>
     
     
     
-    <lastBuildDate>Fri, 24 Jul 2026 21:21:17 +0300</lastBuildDate><atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 24 Jul 2026 21:21:17 +0300</lastBuildDate><atom:link href="https://maksimenko314.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Эффективный и современный C&#43;&#43;</title>
-      <link>http://localhost:1313/post/modern_effective_cpp/</link>
+      <link>https://maksimenko314.github.io/post/modern_effective_cpp/</link>
       <pubDate>Fri, 24 Jul 2026 21:21:17 +0300</pubDate>
       
       
       
-      <guid>http://localhost:1313/post/modern_effective_cpp/</guid>
+      <guid>https://maksimenko314.github.io/post/modern_effective_cpp/</guid>
       <description>
 
 
@@ -55,12 +55,12 @@
     
     <item>
       <title>Мастер и Маргарита</title>
-      <link>http://localhost:1313/post/masterandmargarita/</link>
+      <link>https://maksimenko314.github.io/post/masterandmargarita/</link>
       <pubDate>Fri, 26 Jun 2026 21:59:26 +0300</pubDate>
       
       
       
-      <guid>http://localhost:1313/post/masterandmargarita/</guid>
+      <guid>https://maksimenko314.github.io/post/masterandmargarita/</guid>
       <description>
 
 
@@ -104,12 +104,12 @@
     
     <item>
       <title>Greeting</title>
-      <link>http://localhost:1313/post/greeting/</link>
+      <link>https://maksimenko314.github.io/post/greeting/</link>
       <pubDate>Fri, 26 Jun 2026 20:15:21 +0300</pubDate>
       
       
       
-      <guid>http://localhost:1313/post/greeting/</guid>
+      <guid>https://maksimenko314.github.io/post/greeting/</guid>
       <description>
 
 
