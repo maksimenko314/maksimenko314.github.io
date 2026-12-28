@@ -2,22 +2,49 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Еще один блог программиста</title>
-    <link>https://maksimenko314.github.io/post/</link>
+    <link>http://localhost:1313/post/</link>
     <description>Recent content in Posts on Еще один блог программиста</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ru-ru</language>
     
     
     
-    <lastBuildDate>Fri, 24 Jul 2026 21:21:17 +0300</lastBuildDate><atom:link href="https://maksimenko314.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Dec 2026 20:33:29 +0300</lastBuildDate><atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Странный дом</title>
+      <link>http://localhost:1313/post/strange_houses/</link>
+      <pubDate>Sat, 26 Dec 2026 20:33:29 +0300</pubDate>
+      
+      
+      
+      <guid>http://localhost:1313/post/strange_houses/</guid>
+      <description>
+
+
+&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Странный дом
+  &lt;a href=&#34;#%d1%81%d1%82%d1%80%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d0%b4%d0%be%d0%bc&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h1&gt;
+
+&lt;p&gt;Осенью прочитал две части &amp;ldquo;Странного дома&amp;rdquo; Укэцу. Это загадочный детектив с очень интересной подачей. Загадка прячется в представленных планировках квартир и домов. И Вы с героями расследуете дела, вглядываясь в эти планы. Я впервые встречаюсь с такой подачей материала, поэтому открыв книгу впервые, я сразу захотел ее прочитать. Сам текст нагоняет жути и ужаса, что делает произведения не только детективом, но и триллером. Думаю, что Вам понравиться чтение данных книг, если вы любите ужасы, триллеры или детективы. Есть еще третья часть - &amp;ldquo;Странные картинки&amp;rdquo;, где расследование ведется по картинкам, но, к сожалению, я эту книгу случайно оставил в самолете, и поэтому не прочитал. Надеюсь, что в ближайшее время ее куплю и продолжу прочтение.&lt;/p&gt;</description>
+    </item>
+    
     <item>
       <title>Эффективный и современный C&#43;&#43;</title>
-      <link>https://maksimenko314.github.io/post/modern_effective_cpp/</link>
+      <link>http://localhost:1313/post/modern_effective_cpp/</link>
       <pubDate>Fri, 24 Jul 2026 21:21:17 +0300</pubDate>
       
       
       
-      <guid>https://maksimenko314.github.io/post/modern_effective_cpp/</guid>
+      <guid>http://localhost:1313/post/modern_effective_cpp/</guid>
       <description>
 
 
@@ -55,12 +82,12 @@
     
     <item>
       <title>Мастер и Маргарита</title>
-      <link>https://maksimenko314.github.io/post/masterandmargarita/</link>
+      <link>http://localhost:1313/post/masterandmargarita/</link>
       <pubDate>Fri, 26 Jun 2026 21:59:26 +0300</pubDate>
       
       
       
-      <guid>https://maksimenko314.github.io/post/masterandmargarita/</guid>
+      <guid>http://localhost:1313/post/masterandmargarita/</guid>
       <description>
 
 
@@ -104,12 +131,12 @@
     
     <item>
       <title>Greeting</title>
-      <link>https://maksimenko314.github.io/post/greeting/</link>
+      <link>http://localhost:1313/post/greeting/</link>
       <pubDate>Fri, 26 Jun 2026 20:15:21 +0300</pubDate>
       
       
       
-      <guid>https://maksimenko314.github.io/post/greeting/</guid>
+      <guid>http://localhost:1313/post/greeting/</guid>
       <description>
 
 
